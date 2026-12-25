@@ -1,0 +1,7 @@
+{
+    "name": "GhostExpress.Editor",
+    "rootNamespace": "GhostExpress.EditorTools",
+    "references": [ "GhostExpress.Domain", "GhostExpress.Runtime", "UnityEngine.UI", "Unity.TextMeshPro", "Unity.InputSystem" ],
+    "includePlatforms": [ "Editor" ],
+    "autoReferenced": true
+}

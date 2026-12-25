@@ -1,0 +1,10 @@
+{
+    "name": "GhostExpress.Tests.EditMode",
+    "rootNamespace": "GhostExpress.Tests",
+    "references": [ "GhostExpress.Domain", "GhostExpress.Runtime", "GhostExpress.Editor", "Unity.TextMeshPro", "UnityEngine.TestRunner", "UnityEditor.TestRunner" ],
+    "includePlatforms": [ "Editor" ],
+    "overrideReferences": true,
+    "precompiledReferences": [ "nunit.framework.dll" ],
+    "autoReferenced": false,
+    "defineConstraints": [ "UNITY_INCLUDE_TESTS" ]
+}

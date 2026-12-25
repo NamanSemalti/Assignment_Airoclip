@@ -1,0 +1,21 @@
+{
+  "id": 3,
+  "name": "The sealed station",
+  "difficulty": "advanced",
+  "tickMs": 300,
+  "groupSize": 4,
+  "houseRows": 2,
+  "railCapacity": 16,
+  "path": { "shape": "roundedRect", "steps": 16, "radius": 0.14, "bounds": [0.07, 0.31, 0.93, 0.69], "clockwise": true },
+  "houses": [
+    { "id": "A", "port": 0,  "at": [0.26, 0.198], "door": { "side": "bottom", "x": 0.16 }, "rows": ["R", "B"] },
+    { "id": "B", "port": 4,  "at": [0.74, 0.198], "door": { "side": "bottom", "x": 0.84 }, "rows": ["Y", "R"] },
+    { "id": "C", "port": 7,  "at": [0.74, 0.857], "door": { "side": "top", "x": 0.90 }, "rows": ["B", "G"] },
+    { "id": "E", "port": 9,  "at": [0.50, 0.517], "door": { "side": "bottom", "x": 0.662 }, "rows": ["G", "Y"] },
+    { "id": "D", "port": 12, "at": [0.26, 0.857], "door": { "side": "top", "x": 0.16 }, "rows": [] }
+  ],
+  "lock": { "house": "E", "requires": ["R", "B"] },
+  "tutorial": { "text": "Send red and blue past the crystals before they settle.", "taps": [] },
+  "decor": [],
+  "solution": ["B", "A", "C", "E", "D"]
+}

@@ -1,0 +1,6 @@
+{
+    "name": "GhostExpress.Runtime",
+    "rootNamespace": "GhostExpress",
+    "references": [ "GhostExpress.Domain", "UnityEngine.UI", "Unity.TextMeshPro", "Unity.InputSystem" ],
+    "autoReferenced": true
+}

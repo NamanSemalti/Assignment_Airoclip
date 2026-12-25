@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "name": "Moon circle",
+  "difficulty": "medium",
+  "tickMs": 300,
+  "groupSize": 4,
+  "houseRows": 2,
+  "railCapacity": 16,
+  "path": { "shape": "circle", "steps": 16, "radius": 0, "bounds": [0.20, 0.30, 0.80, 0.70], "clockwise": true },
+  "houses": [
+    { "id": "A", "port": 0,  "at": [0.26, 0.198], "door": { "side": "bottom", "x": 0.165 }, "rows": ["R", "B"] },
+    { "id": "B", "port": 4,  "at": [0.74, 0.198], "door": { "side": "bottom", "x": 0.835 }, "rows": ["Y", "R"] },
+    { "id": "C", "port": 8,  "at": [0.74, 0.857], "door": { "side": "top", "x": 0.835 }, "rows": ["B", "Y"] },
+    { "id": "D", "port": 12, "at": [0.26, 0.857], "door": { "side": "top", "x": 0.165 }, "rows": [] }
+  ],
+  "decor": [
+    { "sprite": "lantern", "at": [0.085, 0.50], "height": 0.17 },
+    { "sprite": "lantern", "at": [0.915, 0.50], "height": 0.17 }
+  ],
+  "solution": ["A", "B", "C", "D"]
+}

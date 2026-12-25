@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="GhostExpress.Tests.EditMode.csproj" />
+  <Project Path="GhostExpress.Runtime.csproj" />
+  <Project Path="GhostExpress.Editor.csproj" />
+  <Project Path="GhostExpress.Domain.csproj" />
+  <Project Path="GhostExpress.Tests.PlayMode.csproj" />
+</Solution>

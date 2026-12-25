@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e22a9726558e4544ad3d91d10859c1c, type: 3}
+  m_Name: SpriteCatalog
+  m_EditorClassIdentifier: 
+  entries:
+  - key: village
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 56c37524ad5f18c49a253bf7d394793a, type: 3}
+  - key: ghost_red
+    final: {fileID: 21300000, guid: fd1910c6b1858a240bd12d10050377b4, type: 3}
+    placeholder: {fileID: 21300000, guid: bd14010888716394c9657290f1e10da7, type: 3}
+  - key: ghost_blue
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 4d87a0e3af2cb924d9a8b3ecc52e3402, type: 3}
+  - key: ghost_yellow
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 9043eadb5ffded94ea9148994982972e, type: 3}
+  - key: ghost_green
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: cabe85206dbe8574c9e54b5277435bb2, type: 3}
+  - key: roof
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 0977111e3269c454c893a4cd6a3406d4, type: 3}
+  - key: lantern
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: dc6ff4b68c03c8e4b8e3438c52a41bce, type: 3}
+  - key: pumpkin
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: effd9863f266cf94cbb789f5f0726268, type: 3}
+  - key: lock
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 687cb13ee01a5fc4eac0a6dde56afef9, type: 3}
+  - key: gem_red
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 2349d0a916987c545b3b24a350209f88, type: 3}
+  - key: gem_blue
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 0658acc163743544f8d63b74d9348d90, type: 3}
+  - key: plaque
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 909a6a85f693fe5438f9398451787ede, type: 3}
+  - key: button
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: f54445b5423631140acb8cc0283518c3, type: 3}
+  - key: ui_round
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 3960d1800b5b17c41b9bf760cbf11815, type: 3}
+  - key: ui_disc
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 5426ffc146f35944ba89ea6f9ee957dc, type: 3}
+  - key: ui_ring
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 208968611e9532e4a827e971ec0b64cc, type: 3}
+  - key: ui_glow
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: d23664071fcddab46a945543da6686a4, type: 3}
+  - key: ui_chevron
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: e3125ea8bdf161e4abc1d710741ee705, type: 3}
+  - key: ui_check
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 6831907d2b12be4448da293b44c2a2bd, type: 3}
+  - key: ui_spark
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 25a2722355913e142bf3b95b2c45cd6d, type: 3}
+  - key: ui_pause
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: dc876b28b381b7f4e9b0efcb9896e11b, type: 3}
+  - key: ui_restart
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 001bded4303f4c5408671aae3b8c806d, type: 3}
+  - key: ui_link
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: de16f11d31c973f48911162f21fa95dd, type: 3}
+  - key: ui_moon
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 9538fcf811ef4bf469b4e6cb238be926, type: 3}
+  - key: ui_ghost
+    final: {fileID: 0}
+    placeholder: {fileID: 21300000, guid: 014e7b023bbf3f541b92c4da7598caf2, type: 3}
+  font: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  textMaterial: {fileID: 2100000, guid: c99b9553a377cb24c9558ffc323f64eb, type: 2}
